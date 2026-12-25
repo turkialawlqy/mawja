@@ -1,12 +1,12 @@
 {
- "version": "3.2.5",
+ "version": "3.2.6",
  "chromeStore": "https://chromewebstore.google.com/detail/gkjcahohiijppenjembkjjogobceknde",
  "chromeId": "gkjcahohiijppenjembkjjogobceknde",
  "firefoxStore": "",
  "files": {
   "windows": {
    "file": "Mawja-windows-x64.exe",
-   "sha256": "7246d487158f5a0c468b681d3c60b224eb0a626b9b77c7b0fe07159faedb2fb8"
+   "sha256": "671a5bc9a5cd5dab2a7a87a6682be8c6cae64c616abd1ba395ab9d948688865a"
   }
  }
 }
