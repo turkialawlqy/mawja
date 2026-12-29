@@ -2,7 +2,7 @@
  "version": "3.2.6",
  "chromeStore": "https://chromewebstore.google.com/detail/gkjcahohiijppenjembkjjogobceknde",
  "chromeId": "gkjcahohiijppenjembkjjogobceknde",
- "firefoxStore": "",
+ "firefoxStore": "https://addons.mozilla.org/firefox/addon/mawja-video-downloader/",
  "files": {
   "windows": {
    "file": "Mawja-windows-x64.exe",
